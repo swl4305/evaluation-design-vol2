@@ -16,7 +16,7 @@
 
 - Manski, C. F., & Tetenov, A. (2016). Sufficient trial size to inform clinical practice. *Proceedings of the National Academy of Sciences, 113*(38), 10518–10523. 검정력 관례 대신 처치 선택의 의사결정에서 표본 크기를 정하자고 제안했다(8.2).
 - Hemming, K., Eldridge, S., Forbes, G., Weijer, C., & Taljaard, M. (2017). How to design efficient cluster randomised trials. *BMJ, 358*, j3064. 군집 크기의 체감, 군집 수의 하한, 군집 수와 크기를 함께 정하는 실무 도구를 제시했다(8.3).
-- Olsen, R. B., Orr, L. L., Bell, S. H., & Stuart, E. A. (2013). External validity in policy evaluations that choose sites purposively. *Journal of Policy Analysis and Management, 32*(1), 107–121. 목적 선정이 만드는 현장 선정 편의를 개념 모형으로 정리했다(8.5).
+- Olsen, R. B., Orr, L. L., Bell, S. H., & Stuart, E. A. (2013). External validity in policy evaluations that choose sites purposively. *Journal of Policy Analysis and Management, 32*(1), 107–121. 목적 선정이 만드는 현장 선택 편의를 개념 모형으로 정리했다(8.5).
 - Weiss, M. J., Bloom, H. S., Verbitsky-Savitz, N., Gupta, H., Vigil, A. E., & Cullinan, D. N. (2017). How much do the effects of education and training programs vary across sites? Evidence from past multisite randomized trials. *Journal of Research on Educational Effectiveness, 10*(4), 843–876. 다지점 실험 16건으로 현장 간 효과 변동을 추정했다(8.5).
 - Bell, S. H., Stapleton, D. C., Wood, M., & Gubits, D. (2023). Embedding a proof-of-concept test in an at-scale national policy experiment: Greater policy learning but at what cost to statistical power? *American Journal of Evaluation, 44*(1), 118–132. 두 의사결정을 한 실험에 담을 때의 검정력 비용을 BOND로 보였다(8.5).
 
