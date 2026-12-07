@@ -17,7 +17,7 @@
 - Befani, B. (2020a). *Choosing appropriate evaluation methods: A tool for assessment and selection* (version 2). CECAN. 평가 질문, 목표, 요구조건으로 15개 방법을 비교하는 선택 도구와 그 한계를 설명한다(5.1, 5.7).
 - Millennium Challenge Corporation. (2012). *Principles into practice: Impact evaluations of agriculture projects*. 무작위 순차도입이 무너진 경로와 평가할 수 있는 구성요소를 고르라는 교훈을 정리했다(5.3, 5.5).
 - Campos, F., Coville, A., Fernandes, A. M., Goldstein, M., & McKenzie, D. (2014). Learning from the experiments that never happened. *Journal of the Japanese and International Economies, 33*, 4–24. 실험을 완료하지 못한 일곱 사업의 경위와 교훈을 기록했다(5.3, 5.5).
-- Pearson, D., Torgerson, D., McDougall, C., & Bowles, R. (2010). Parable of two agencies, one of which randomizes. *The Annals of the American Academy of Political and Social Science, 628*, 11–29. 같은 사업을 두 기관이 다른 설계로 도입한 결과를 비교하였다(5.3).
+- Pearson, D., Torgerson, D., McDougall, C., & Bowles, R. (2010). Parable of two agencies, one of which randomizes. *The Annals of the American Academy of Political and Social Science, 628*(1), 11–29. 같은 사업을 두 기관이 다른 설계로 도입한 결과를 비교하였다(5.3).
 - de Vocht, F., Katikireddi, S. V., McQuire, C., Tilling, K., Hickman, M., & Craig, P. (2021). Conceptualising natural and quasi experiments in public health. *BMC Medical Research Methodology, 21*, 32. 자연실험을 표적시험의 틀로 기술하는 방법을 제시한다(5.6).
 
 ---

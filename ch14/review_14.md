@@ -15,7 +15,7 @@
 ## 더 읽을거리
 
 - Wong, M., Cook, T. D., & Steiner, P. M. (2015). Adding design elements to improve time series designs: No Child Left Behind as an example of causal pattern-matching. *Journal of Research on Educational Effectiveness, 8*(2), 245–279. 설계 요소마다 배제하는 대안 설명을 짝지어 단절시계열을 보강하는 과정을 한 사례로 따라간다.
-- Lawlor, D. A., Tilling, K., & Davey Smith, G. (2016). Triangulation in aetiological epidemiology. *International Journal of Epidemiology, 45*(6), 1866–1886. 편의의 원천이 다른 접근을 고르고 예상되는 편의의 방향을 적는 삼각측정의 기준을 제시한다.
+- Lawlor, D. A., Tilling, K., & Davey Smith, G. (2016). Triangulation in aetiological epidemiology. *International Journal of Epidemiology, 45*(6), 1866–1886. 편의의 원천이 다른 접근을 고르고 예상되는 편의의 방향을 적는 삼각검증의 기준을 제시한다.
 - Eggers, A. C., Tuñón, G., & Dafoe, A. (2024). Placebo tests for causal inference. *American Journal of Political Science, 68*(3), 1106–1121. 위약 검정을 무엇을 바꾸는가로 분류하고 점검마다 필요한 추가 가정을 밝힌다.
 - Independent Evaluation Group [IEG]. (2010). *A multicomponent irrigation program in Peru: Evaluating the impact on farm households*. World Bank. 구성요소마다 다른 비교를 찾고 질적 조사로 보완성의 경로를 설명한 평가 보고서이다.
 - Hooper, R., Hemming, K., & Li, F. (2026). The wood and the trees: Estimands in cluster randomised trials. *Trials, 27*, 312. 의사결정자의 관점마다 추정대상이 달라지는 문제를 군집 실험에서 짧게 정리한다.

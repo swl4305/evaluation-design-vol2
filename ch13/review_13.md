@@ -18,7 +18,7 @@
 - Heckman, J. J., Ichimura, H., & Todd, P. E. (1997). Matching as an econometric evaluation estimator: Evidence from evaluating a job training programme. *The Review of Economic Studies, 64*(4), 605–654. 같은 노동시장과 같은 설문지가 비교집단의 편의를 얼마나 줄이는지 실험 자료로 보였다(13.6).
 - Steiner, P. M., Cook, T. D., Shadish, W. R., & Clark, M. H. (2010). The importance of covariate selection in controlling for selection bias in observational studies. *Psychological Methods, 15*(3), 250–267. 어떤 공변량을 측정하느냐가 보정 방법보다 편의 제거를 크게 좌우함을 보였다(13.5).
 - Coleman, B. E. (1999). The impact of group lending in Northeast Thailand. *Journal of Development Economics, 60*(1), 105–141. 미래 회원을 미리 확인한 마을과 기존 마을의 회원·비회원을 함께 조사해 사업 배치와 자기선택을 함께 통제했다(13.4).
-- Witman, A., Beadles, C., Liu, Y., Larsen, A., Kafali, N., Gandhi, S., Amico, P., & Hoerger, T. (2019). Comparison group selection in the presence of rolling entry for health services research: Rolling entry matching. *Health Services Research, 54*, 492–501. 참여자가 조금씩 들어오는 사업에서 비교집단의 시작 시점을 맞추는 방법을 보였다(13.6).
+- Witman, A., Beadles, C., Liu, Y., Larsen, A., Kafali, N., Gandhi, S., Amico, P., & Hoerger, T. (2019). Comparison group selection in the presence of rolling entry for health services research: Rolling entry matching. *Health Services Research, 54*(2), 492–501. 참여자가 조금씩 들어오는 사업에서 비교집단의 시작 시점을 맞추는 방법을 보였다(13.6).
 
 ---
 [← 제13장 자료 목록](README.md) · [전체 목록](../README.md) · [참고문헌](../references.md)
